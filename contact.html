@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Vedant Capital Services</title>
+  <meta name="description" content="Contact Vedant Capital Services for a free consultation on share recovery and transmission services.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <a href="index.html" class="nav-brand">Vedant Capital Services</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+<main class="section">
+  <div class="container">
+    <h2>Get in Touch</h2>
+    <p class="lead">Fill the form and our team will contact you within one business day.</p>
+    <div id="formAlert" style="display:none; margin-bottom: 1rem; font-weight:600;"></div>
+    <form id="leadForm" style="display:grid; gap:1rem; max-width: 620px;">
+      <label>Name *<input type="text" name="name" required placeholder="Your full name" style="width:100%; padding:.7rem; border:1px solid #ced7e4; border-radius:8px;"></label>
+      <label>Email *<input type="email" name="email" required placeholder="you@example.com" style="width:100%; padding:.7rem; border:1px solid #ced7e4; border-radius:8px;"></label>
+      <label>Phone *<input type="tel" name="phone" required placeholder="+91 -" style="width:100%; padding:.7rem; border:1px solid #ced7e4; border-radius:8px;"></label>
+      <label>Service Required *
+        <select name="service" required style="width:100%; padding:.7rem; border:1px solid #ced7e4; border-radius:8px;">
+          <option value="">Choose a service</option>
+          <option>IEPF Share Recovery</option>
+          <option>Transmission of Shares</option>
+          <option>Duplicate Share Certificate</option>
+          <option>Other Investor Services</option>
+        </select>
+      </label>
+      <label>Message<input name="message" placeholder="Share details of your case (optional)" style="width:100%; min-height:90px; padding:.7rem; border:1px solid #ced7e4; border-radius:8px;"></label>
+      <label>Document Upload (Optional)
+        <input type="file" name="document" accept="application/pdf,image/*" style="width:100%;">
+      </label>
+      <button class="btn btn-primary" type="submit">Submit Your Case</button>
+    </form>
+
+    <div style="margin-top:2rem;">
+      <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+      <p><strong>Email:</strong> info@vedantcapital.com</p>
+      <p><strong>Address:</strong> Delhi, India</p>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div><strong>Vedant Capital Services</strong></div>
+    <div><a href="index.html">Home</a> | <a href="privacy.html">Privacy</a></div>
+    <div>📞 +91-XXXXXXXXXX</div>
+  </div>
+</footer>
+<a class="whatsapp-fab" href="https://wa.me/919999999999?text=Hello%20Vedant%20Capital%20Services%2C%20I%20need%20help%20with%20share%20recovery" target="_blank" rel="noopener noreferrer">
+  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp">
+</a>
+<script src="script.js"></script>
+</body>
+</html>

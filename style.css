@@ -1,0 +1,55 @@
+/* Vedant Capital Services Website Styles */
+:root {
+  --bg: #f4f8fb;
+  --surface: #ffffff;
+  --text: #1c2440;
+  --muted: #57607a;
+  --primary: #0f3f82;
+  --accent: #c49a2d;
+  --danger: #c03221;
+  --radius: 12px;
+}
+* { box-sizing: border-box; }
+body { margin:0; font-family: 'Inter', 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+.container { width: min(1200px, 90%); margin: 0 auto; }
+a { color: var(--primary); text-decoration: none; }
+header { background: #fff; border-bottom: 1px solid #eaecef; position: sticky; top:0; z-index: 999; }
+.navbar { display:flex; align-items:center; justify-content:space-between; padding: 0.8rem 0; }
+.nav-brand { font-size:1.45rem; font-weight:800; color: var(--primary); }
+.nav-links { display:flex; gap:1rem; }
+.nav-links a { padding:0.55rem 0.7rem; border-radius:8px; font-size:.95rem; color: var(--text); }
+.nav-links a:hover { background: #eff4ff; }
+.hero { min-height: 75vh; display:grid; place-items:center; background: linear-gradient(135deg, #073d83, #295dae 60%); color:#fff; text-align:center; }
+.hero h1 { margin:0; font-size: clamp(2rem, 5vw, 3.5rem); }
+.hero p { font-size:1.2rem; margin:.8rem auto 1.4rem; max-width: 750px; }
+.btn { display:inline-flex; align-items:center; justify-content:center; padding:.72rem 1.1rem; border-radius:8px; font-weight:700; border:0; cursor:pointer; transition:.25s; }
+.btn-primary { background: var(--accent); color:#fff; }
+.btn-primary:hover { filter: brightness(1.05); }
+.btn-secondary { background: #fff; color: var(--primary); border:1px solid #d6deed; }
+.section { padding:90px 0; }
+.section h2 { font-size:2rem; margin-bottom:1rem; color: var(--primary); }
+.section p.lead { max-width: 760px; margin-bottom:1.2rem; color: var(--muted); }
+.card-grid { display:grid; gap:1rem; grid-template-columns: repeat(auto-fit, minmax(225px,1fr)); }
+.card { background:#fff; border:1px solid #e6ebf2; border-radius: var(--radius); padding:1.2rem; box-shadow: 0 3px 17px rgba(27,37,61,0.06); }
+.card h3 { margin:0 0 .65rem; color: var(--primary); }
+.card p { color: #555; margin: 0.3rem 0 0.7rem; }
+.card ul { margin:0.4rem 0 0; padding-left: 1.2rem; color: #4f5870; }
+.process-list, .faq-list { list-style: none; padding:0; margin:0; }
+.process-list li, .faq-list li { margin-bottom:.8rem; }
+.process-list li::before { content:'✔'; margin-right:0.5rem; color: var(--accent); }
+.faq-list li { border-bottom:1px solid #e9ecf4; padding:.8rem 0; }
+.faq-question { font-weight:700; color: #1a2540; }
+.footer { padding: 2rem 0; background:#0f3f82; color:#fff; }
+.footer .container { display:flex; flex-wrap: wrap; gap:1rem; justify-content: space-between; }
+.footer a { color:#e4eafd; }
+.whatsapp-fab { position: fixed; right:18px; bottom:18px; width:52px; height:52px; background:#25d366; border-radius:50%; display:flex; justify-content:center; align-items:center; box-shadow: 0 8px 18px rgba(0,0,0,0.2); z-index:1000; }
+.whatsapp-fab img { width:28px; filter: drop-shadow(0 0 0 #000); }
+@media (max-width: 800px) {
+  .navbar { flex-wrap:wrap; gap:.8rem; }
+  .hero { padding: 3rem 0; }
+  .section { padding: 65px 0; }
+}
+@media (max-width: 520px) {
+  .hero p { font-size:1rem; }
+  .nav-links { display:none; }
+}
